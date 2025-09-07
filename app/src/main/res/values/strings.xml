@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Crypto News</string>
+    <string name="no_news">No news</string>
+    <string name="no_data">No data</string>
+    <string name="toplist">TopList</string>
+    <string name="news">News</string>
+    <string name="live_updates">Live Updates</string>
+    <string name="live_updates_coins">Live Updates Coins</string>
+</resources>
